@@ -1,0 +1,15 @@
+{
+  "name": "nova/clothing-shop",
+  "description": "NOVA Clothing Shop - PHP MVC e-commerce skeleton",
+  "type": "project",
+  "require": {
+    "php": ">=8.1",
+    "vlucas/phpdotenv": "^5.6"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "app/",
+      "Core\\": "core/"
+    }
+  }
+}

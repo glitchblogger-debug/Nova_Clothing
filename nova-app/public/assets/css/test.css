@@ -1,0 +1,12 @@
+/* Test CSS file */
+body::before {
+  content: "CSS is working!";
+  position: fixed;
+  top: 10px;
+  right: 10px;
+  background: #7c3aed;
+  color: white;
+  padding: 5px 10px;
+  border-radius: 4px;
+  z-index: 9999;
+}
